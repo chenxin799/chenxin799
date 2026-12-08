@@ -9,11 +9,6 @@
 ![Bun](https://img.shields.io/badge/-Bun-000000?style=flat-square&logo=bun&logoColor=white)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=chenxin799&show_icons=true&hide_rank=true&hide_border=true&theme=tokyonight">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=chenxin799&show_icons=true&hide_rank=true&hide_border=true">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=chenxin799&layout=compact&hide_border=true&theme=tokyonight">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenxin799&layout=compact&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=chenxin799&hide_border=true&theme=tokyonight">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=chenxin799&hide_border=true">
 </picture>
